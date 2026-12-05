@@ -1,0 +1,318 @@
+[
+  {
+    "id": "yt_1795726007_380",
+    "title": "Kenapa Sapi Suka Mengunyah Makanan Terus?",
+    "niche": "Anak-Anak",
+    "made_for_kids": true,
+    "viral_score": "93/100",
+    "growth_reason": "Views anak sangat stabil & replay tinggi (bagus bangun subscriber cepat).",
+    "status": "pending_acc",
+    "duration": 30,
+    "bgm_track": "assets/audio/bgm_chill_lofi.wav",
+    "description": "Fakta unik hewan yang seru dan mendidik untuk anak-anak. Tonton sampai habis ya!",
+    "hashtags": [
+      "#shorts",
+      "#edukasi",
+      "#hewanlucu"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/CH_cow_2.jpg/960px-CH_cow_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "created_by": "Maya (Riset), Ardi (Naskah), Raka & Kiki (Video)",
+    "created_at": "Hari ini, 20:46 WIB",
+    "scenes": [
+      {
+        "headline": "SAPI SUKA MENGUNYAH",
+        "narration": "Hai adik-adik, tahukah kalian kenapa sapi terlihat selalu mengunyah makanan sepanjang hari?",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/CH_cow_2.jpg/960px-CH_cow_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "hero_zoom",
+        "visual_query": "Dairy cattle"
+      },
+      {
+        "headline": "PERUT ISTIMEWA",
+        "narration": "Ternyata, sapi memiliki empat bagian perut yang membuat mereka bisa mencerna rumput dengan sangat baik.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Spanish_festoon_%28Zerynthia_rumina%29.jpg/960px-Spanish_festoon_%28Zerynthia_rumina%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Rumen"
+      },
+      {
+        "headline": "MAKANAN MASUK LAGI",
+        "narration": "Uniknya, mereka memuntahkan kembali makanan dari perut untuk dikunyah ulang agar semakin halus.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Sawrey_Gilpin_-_Cow_Grazing_-_B1977.14.5537_-_Yale_Center_for_British_Art.jpg/960px-Sawrey_Gilpin_-_Cow_Grazing_-_B1977.14.5537_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pan_slide",
+        "visual_query": "Cow grazing"
+      },
+      {
+        "headline": "SAPI SEHAT CERIA",
+        "narration": "Proses hebat ini membantu sapi menyerap semua nutrisi penting agar tubuhnya tetap sehat dan kuat.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dairy_farm_2.jpg/960px-Dairy_farm_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Dairy farm"
+      },
+      {
+        "headline": "FAKTA UNIK LAINNYA",
+        "narration": "Makanya, jangan lupa minum susu setiap hari agar kita juga tumbuh sehat seperti sapi!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/New_born_Frisian_red_white_calf.jpg/960px-New_born_Frisian_red_white_calf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pullback_cta",
+        "visual_query": "Calf"
+      }
+    ],
+    "discussion_history": [
+      {
+        "sender": "Maya & Ardi",
+        "time": "20:46",
+        "text": "Bos Ahmad, Shorts Anak-Anak baru sudah jadi (5 gambar berbeda, 30 detik + narasi & musik). Skor Viral: 93/100. Menunggu ACC Final!"
+      }
+    ]
+  },
+  {
+    "id": "yt_1795725985_369",
+    "title": "Fakta Lucu Lumba-Lumba Tidur Dengan Satu Mata Terbuka!",
+    "niche": "Anak-Anak",
+    "made_for_kids": true,
+    "status": "pending_acc",
+    "duration": 30,
+    "bgm_track": "assets/audio/bgm_chill_lofi.wav",
+    "description": "Tahukah adik-adik kalau lumba-lumba adalah hewan laut super cerdas yang tidur hanya pakai setengah otaknya?",
+    "hashtags": [
+      "#shorts",
+      "#edukasianak",
+      "#faktahewan",
+      "#lumbalumba"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Eilat_Dolphin_Reef_%283%29.jpg/960px-Eilat_Dolphin_Reef_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "created_by": "Maya (Riset), Ardi (Naskah), Raka & Kiki (Video)",
+    "created_at": "Hari ini, 20:46 WIB",
+    "scenes": [
+      {
+        "headline": "HEWAN SUPER PINTAR",
+        "narration": "Halo adik-adik! Kenalan yuk dengan lumba-lumba, hewan laut yang super pintar dan ramah!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Eilat_Dolphin_Reef_%283%29.jpg/960px-Eilat_Dolphin_Reef_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "hero_zoom",
+        "visual_query": "Dolphin"
+      },
+      {
+        "headline": "TIDUR SETENGAH OTAK",
+        "narration": "Uniknya, lumba-lumba tidak pernah tidur lelap sepenuhnya seperti manusia karena harus bernapas di permukaan!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg/960px-010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Bottlenose dolphin"
+      },
+      {
+        "headline": "SATU MATA TERBUKA",
+        "narration": "Saat setengah otaknya tidur, satu matanya tetap terbuka untuk menjaga diri dari bahaya di laut!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ocean_beach_at_low_tide_against_the_sun.jpg/960px-Ocean_beach_at_low_tide_against_the_sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pan_slide",
+        "visual_query": "Ocean"
+      },
+      {
+        "headline": "BERKOMUNIKASI DENGAN SIULAN",
+        "narration": "Setiap lumba-lumba juga punya suara siulan unik seperti nama panggilan untuk menyapa teman-temannya!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/009_Pod_of_Spinner_dolphins_swimming_in_the_Indian_ocean_Photo_by_Giles_Laurent.jpg/960px-009_Pod_of_Spinner_dolphins_swimming_in_the_Indian_ocean_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Spinner dolphin"
+      },
+      {
+        "headline": "JAGA LAUT KITA!",
+        "narration": "Seru banget ya fakta lumba-lumba! Yuk sama-sama jaga kebersihan laut dan klik tombol subscribe!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Coral_Outcrop_Flynn_Reef.jpg/960px-Coral_Outcrop_Flynn_Reef.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pullback_cta",
+        "visual_query": "Coral reef"
+      }
+    ],
+    "discussion_history": [
+      {
+        "sender": "Maya & Ardi",
+        "time": "20:46",
+        "text": "Bos Ahmad, Shorts Anak-Anak baru sudah jadi (30 detik + narasi & musik). Label: Made for Kids. Menunggu ACC Final!"
+      }
+    ]
+  },
+  {
+    "id": "yt_1795700001",
+    "title": "3 Momen Comeback Paling Gila di Liga Champions yang Bikin Merinding!",
+    "niche": "Sepak Bola",
+    "made_for_kids": false,
+    "status": "rejected",
+    "duration": 30,
+    "bgm_track": "assets/audio/bgm_viral_beat.wav",
+    "description": "Dari Istanbul 2005 hingga Camp Nou 2017! Ini 3 momen comeback paling mustahil dalam sejarah Liga Champions. Mana favoritmu?",
+    "hashtags": [
+      "#shorts",
+      "#sepakbola",
+      "#ligachampions",
+      "#faktaunikbola"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1076_LR10_by_Stepro.jpg/960px-2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1076_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "created_by": "Maya (Riset), Ardi (Naskah), Raka & Kiki (Video)",
+    "created_at": "Hari ini, 08:30 WIB",
+    "scenes": [
+      {
+        "headline": "COMEBACK PALING GILA!",
+        "narration": "Pernah lihat tim tertinggal 3 gol tapi tetap lolos? Ini 3 comeback paling gila di Liga Champions!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1076_LR10_by_Stepro.jpg/960px-2019-05-18_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_1076_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "hero_zoom",
+        "visual_query": "UEFA Champions League"
+      },
+      {
+        "headline": "ISTANBUL 2005: LIVERPOOL",
+        "narration": "Pertama, final 2005. Liverpool tertinggal 0-3 dari AC Milan, lalu membalas 3 gol dalam 6 menit dan juara!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Atat%C3%BCrk_Olimpiyat.jpg/960px-Atat%C3%BCrk_Olimpiyat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Ataturk Olympic Stadium"
+      },
+      {
+        "headline": "LA REMONTADA 2017",
+        "narration": "Kedua, Barcelona vs PSG 2017. Kalah 0-4 di leg pertama, Barca membalikkan keadaan menang 6-1 di Camp Nou!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/960px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pan_slide",
+        "visual_query": "Camp Nou Barcelona"
+      },
+      {
+        "headline": "CORNER TAKEN QUICKLY",
+        "narration": "Ketiga, Liverpool vs Barcelona 2019. Kalah 0-3, Liverpool menang 4-0 lewat tendangan sudut cepat ikonik!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Paisley_Gateway%2C_Anfield.jpg/960px-Paisley_Gateway%2C_Anfield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Anfield Liverpool"
+      },
+      {
+        "headline": "MANA FAVORITMU?",
+        "narration": "Dari ketiga keajaiban bola tadi, mana yang paling bikin kamu merinding? Tulis di komentar ya!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fans_of_the_Portuguese_national_football_team_in_Cologne_1.jpg/960px-Fans_of_the_Portuguese_national_football_team_in_Cologne_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pullback_cta",
+        "visual_query": "Football fans"
+      }
+    ],
+    "discussion_history": [
+      {
+        "sender": "Maya & Ardi",
+        "time": "08:30",
+        "text": "Bos Ahmad, Shorts Sepak Bola baru sudah jadi (30 detik + narasi & BGM enerjik). Status: Umum (Bukan Anak-Anak). Siap direview!"
+      }
+    ],
+    "viral_score": "96/100",
+    "growth_reason": "Memicu debat sehat di komentar & share tinggi — algoritma Shorts paling cepat mendorong niche Sepak Bola."
+  },
+  {
+    "id": "yt_1795700002",
+    "title": "Kenapa Jerapah Punya Leher Super Panjang? Fakta Seru Untuk Anak!",
+    "niche": "Anak-Anak",
+    "made_for_kids": true,
+    "status": "rejected",
+    "duration": 30,
+    "bgm_track": "assets/audio/bgm_chill_lofi.wav",
+    "description": "Yuk kenalan sama Jerapah, hewan paling tinggi di dunia! Ternyata jumlah tulang lehernya sama dengan manusia lho!",
+    "hashtags": [
+      "#shorts",
+      "#edukasianak",
+      "#faktahewan",
+      "#ceritaanak"
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Three_giraffes_01.jpg/960px-Three_giraffes_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "created_by": "Maya (Riset), Ardi (Naskah), Raka & Kiki (Video)",
+    "created_at": "Hari ini, 09:00 WIB",
+    "scenes": [
+      {
+        "headline": "HALO ADIK-ADIK!",
+        "narration": "Halo adik-adik! Tahukah kamu hewan darat apa yang paling tinggi di seluruh dunia? Ya, Jerapah!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Three_giraffes_01.jpg/960px-Three_giraffes_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "hero_zoom",
+        "visual_query": "Giraffe"
+      },
+      {
+        "headline": "LEHER 2 METER!",
+        "narration": "Leher jerapah panjangnya bisa mencapai 2 meter supaya mudah mengambil daun segar di puncak pohon tinggi.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Two_male_giraffes_are_necking_in_San_Francisco_Zoo.jpg/960px-Two_male_giraffes_are_necking_in_San_Francisco_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Giraffe neck"
+      },
+      {
+        "headline": "TULANGNYA SAMA?",
+        "narration": "Uniknya, walaupun lehernya panjang banget, jumlah tulang leher jerapah sama seperti manusia, cuma 7 tulang!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Giraffe_skeleton_%2839921295781%29.jpg/960px-Giraffe_skeleton_%2839921295781%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pan_slide",
+        "visual_query": "Giraffe skeleton"
+      },
+      {
+        "headline": "LIDAH WARNA UNGU",
+        "narration": "Lidah jerapah panjang dan berwarna ungu gelap agar tidak terbakar sinar matahari saat makan seharian.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Giraffe-closeup-head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "camera": "detail_closeup",
+        "visual_query": "Giraffe head"
+      },
+      {
+        "headline": "YUK SUBSCRIBE!",
+        "narration": "Wah seru sekali ya belajar fakta hewan hari ini! Jangan lupa subscribe untuk cerita seru berikutnya!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lake_Manyara_Wildlife.jpg/960px-Lake_Manyara_Wildlife.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pullback_cta",
+        "visual_query": "Savanna"
+      }
+    ],
+    "discussion_history": [
+      {
+        "sender": "Maya & Ardi",
+        "time": "09:00",
+        "text": "Bos Ahmad, Shorts Edukasi Anak-Anak sudah jadi (30 detik + musik ceria). Label COPPA: Made for Kids (Aman)."
+      }
+    ],
+    "viral_score": "93/100",
+    "growth_reason": "Views anak sangat stabil & replay tinggi (cocok bangun subscriber cepat)."
+  },
+  {
+    "id": "yt_1795700003",
+    "title": "Rahasia Gol Tendangan Pisang Roberto Carlos yang Bikin Fisika Bingung!",
+    "niche": "Sepak Bola",
+    "made_for_kids": false,
+    "status": "approved",
+    "duration": 30,
+    "bgm_track": "assets/audio/bgm_viral_beat.wav",
+    "description": "Tendangan bebas jarak 35 meter Roberto Carlos tahun 1997 yang berbelok tajam menentang logika! Ini penjelasan singkatnya.",
+    "hashtags": [
+      "#shorts",
+      "#sepakbola",
+      "#robertocarlos",
+      "#tendanganbebas"
+    ],
+    "image_url": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=720&auto=format&fit=crop&q=85",
+    "created_by": "Maya (Riset), Ardi (Naskah), Raka & Kiki (Video)",
+    "created_at": "Kemarin, 16:00 WIB",
+    "scenes": [
+      {
+        "headline": "GOL MUSTAHIL 1997",
+        "narration": "Tahun 1997, Roberto Carlos mencetak gol tendangan bebas yang membuat ilmuwan fisika geleng-geleng kepala!",
+        "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=720&auto=format&fit=crop&q=85",
+        "camera": "hero_zoom",
+        "visual_query": "Roberto Carlos footballer"
+      },
+      {
+        "headline": "JARAK 35 METER",
+        "narration": "Dari jarak 35 meter, bola awalnya melaju jauh ke sisi kanan seperti akan keluar lapangan!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/20121209_PSG-Juvisy_-_free_kick_02.jpg/960px-20121209_PSG-Juvisy_-_free_kick_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Free kick association football"
+      },
+      {
+        "headline": "EFEK MAGNUS",
+        "narration": "Namun tiba-tiba bola berbelok tajam masuk ke tiang gawang! Fenomena ini disebut Efek Magnus.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/CM2_Magnus_Effect_Plane_RC.jpg/960px-CM2_Magnus_Effect_Plane_RC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pan_slide",
+        "visual_query": "Magnus effect"
+      },
+      {
+        "headline": "KECEPATAN 137 KM/JAM",
+        "narration": "Karena ditendang dengan kaki luar berkecepatan 137 kilometer per jam, putaran bola menciptakan tekanan udara!",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Matmut_stadium_de_gerland.jpg/960px-Matmut_stadium_de_gerland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "detail_closeup",
+        "visual_query": "Stade de Gerland"
+      },
+      {
+        "headline": "LEGENDARIS!",
+        "narration": "Sampai sekarang belum ada yang menyamai lengkungan gol ini. Setuju ini gol free kick terbaik?",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Germany_champions_2014_FIFA_World_Cup.jpg/960px-Germany_champions_2014_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "camera": "pullback_cta",
+        "visual_query": "FIFA World Cup Trophy"
+      }
+    ],
+    "discussion_history": [],
+    "viral_score": "96/100",
+    "growth_reason": "Memicu debat sehat di komentar & share tinggi — algoritma Shorts paling cepat mendorong niche Sepak Bola."
+  }
+]

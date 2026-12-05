@@ -1,0 +1,585 @@
+[
+    {
+        "id": "p_1795679857_884",
+        "name": "Kipas Angin Mini Portable LED Display Gantung Leher",
+        "category": "Rumah Tangga",
+        "price": "Rp 68.000",
+        "commission": "15%",
+        "commission_est": "Rp 10.200 / order",
+        "cuan_score": "96/100",
+        "status": "approved",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Hari ini, 07:57 WIB",
+        "why_viral": "Produk ini memicu impulse buying karena menjawab masalah universal cuaca panas ekstrem di Indonesia saat bepergian. Visualnya sangat unik saat dipakai di leher dengan layar LED digital modern, membuat penonton TikTok penasaran dan langsung ingin beli tanpa pikir panjang.",
+        "target_buyer": "Remaja hingga dewasa muda usia 15-35 tahun, komuter KRL, pengendara motor, dan penonton konser yang aktif di luar ruangan.",
+        "highlights": "1. Desain gantung leher bebas genggam yang stylish. 2. Layar LED indikator baterai dan kecepatan angin digital. 3. Baterai tahan lama dengan pengecasan USB Type-C.",
+        "store_name": "Ugreen Official Store",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (27.5RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/ugreen.official.store",
+        "tiktok_store_url": "https://www.tiktok.com/@ugreen_indonesia",
+        "video_ready": true,
+        "link": "https://shopee.co.id/ugreen.official.store",
+        "image_url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "KIPAS ANGIN MINI PORTABLE LED DISP",
+                "badge": "TRENDING 96/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "KUALITAS ORIGINAL GARANSI RESMI",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: REMAJA HINGGA DEWASA MUDA ",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI UGREEN OFFICIAL STORE",
+                "badge": "HARGA Rp 68.000"
+            }
+        ],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "tiktok_script": {
+            "hook": "Sumpah nyesel banget baru tahu ada kipas segokil ini! Anti kepanasan walau naik motor siang bolong.",
+            "story": "Capek kan gerah terus pas di jalan? Tinggal kalungkan di leher, anginnya sejuk banget kayak AC berjalan, dan baterainya awet seharian.",
+            "cta": "Udah gak jaman kepanasan, yuk klik keranjang kuning sekarang sebelum kehabisan!"
+        },
+        "shopee_script": {
+            "hook": "RACUN SHOPEE! KIPAS ANGIN LEHER VIRAL DISKON 60% HARI INI!",
+            "story": "Dilengkapi layar LED, 3 tingkat kecepatan angin, dan desain super ringan yang gak bikin pegal di leher. Dijamin bikin hari-hari kamu adem anti keringetan!",
+            "cta": "Gercep klik keranjang oren di bawah sekarang juga buat klaim gratis ongkirnya!"
+        },
+        "discussion_history": [
+            {
+                "sender": "Dina",
+                "time": "07:57",
+                "text": "Bos Ahmad, kami menemukan barang viral baru: Kipas Angin Mini Portable LED Display Gantung Leher. Skor Cuan 96/100. Menunggu keputusan ACC dari Bos!"
+            },
+            {
+                "sender": "Ahmad (CEO)",
+                "time": "10:04",
+                "text": "✅ Disetujui (ACC) oleh Bos Ahmad. Naskah TikTok & Shopee siap diproduksi/diposting!"
+            }
+        ]
+    },
+    {
+        "id": "p_1795679838_100",
+        "name": "Kipas Angin Mini Portable Leher (Neck Fan) Bladeless LED Display",
+        "category": "Rumah Tangga",
+        "price": "Rp 69.000",
+        "commission": "15%",
+        "commission_est": "Rp 10.350 / order",
+        "cuan_score": "96/100",
+        "status": "approved",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Hari ini, 07:57 WIB",
+        "why_viral": "Visual produk sangat futuristik tanpa baling-baling yang memicu rasa penasaran, sangat solutif untuk cuaca panas ekstrem Indonesia saat naik motor atau jalan kaki, serta menghasilkan visual 'ASMR unboxing' yang memuaskan di FYP.",
+        "target_buyer": "Gen Z & Millennial usia 18-35 tahun, pengendara motor, pekerja lapangan, dan anak kos yang kamarnya tidak ber-AC.",
+        "highlights": "1. Desain bladeless aman tidak bikin rambut tersangkut. 2. Ada indikator baterai LED digital. 3. Bisa di-charge pakai USB dan tahan hingga 6 jam.",
+        "store_name": "Ugreen Official Store",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (27.5RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/ugreen.official.store",
+        "tiktok_store_url": "https://www.tiktok.com/@ugreen_indonesia",
+        "video_ready": true,
+        "link": "https://shopee.co.id/ugreen.official.store",
+        "image_url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "KIPAS ANGIN MINI PORTABLE LEHER (N",
+                "badge": "TRENDING 96/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "KUALITAS ORIGINAL GARANSI RESMI",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: GEN Z & MILLENNIAL USIA 18",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI UGREEN OFFICIAL STORE",
+                "badge": "HARGA Rp 69.000"
+            }
+        ],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "tiktok_script": {
+            "hook": "Sumpah ini penyelamat hidup banget buat yang gampang kepanasan tapi males pegang kipas!",
+            "story": "Tinggal kalungkan di leher, anginnya langsung semriwing dari segala arah tanpa takut rambut nyangkut. Cocok banget buat kalian yang suka keringetan pas naik motor atau jalan di luar ruangan.",
+            "cta": "Udah murah, dapet diskon lagi! Langsung klik keranjang kuning di kiri bawah sebelum kehabisan!"
+        },
+        "shopee_script": {
+            "hook": "RACUN SHOPEE PALING DICARI! Kipas angin leher viral cuma enol-puluh ribuan aja!",
+            "story": "Model bladeless masa kini dengan 3 tingkat kecepatan angin dan baterai super awet. Wajib punya buat ngantor, nongkrong, atau jalan-jalan tanpa takut bau keringat!",
+            "cta": "Check out sekarang juga mumpung lagi promo gratis ongkir, klik keranjang jingga di bawah video ini!"
+        },
+        "discussion_history": [
+            {
+                "sender": "Dina",
+                "time": "07:57",
+                "text": "Bos Ahmad, kami menemukan barang viral baru: Kipas Angin Mini Portable Leher (Neck Fan) Bladeless LED Display. Skor Cuan 96/100. Menunggu keputusan ACC dari Bos!"
+            },
+            {
+                "sender": "Ahmad (CEO)",
+                "time": "07:57",
+                "text": "✅ Disetujui (ACC) oleh Bos Ahmad. Naskah TikTok & Shopee siap diproduksi/diposting!"
+            }
+        ]
+    },
+    {
+        "id": "p_1795608127_661",
+        "name": "Mini Powerbank Capsule Wireless Pocket 5000mAh Direct Plug (Type-C & Lightning)",
+        "category": "Gadget & Aksesoris HP",
+        "price": "Rp 59.000",
+        "commission": "15%",
+        "commission_est": "Rp 8.850 / order",
+        "cuan_score": "96/100",
+        "status": "rejected",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Hari ini, 12:02 WIB",
+        "why_viral": "Bentuknya super ringkas seukuran lipstik tanpa kabel ribet (langsung colok), mengatasi ketakutan baterai habis (battery anxiety) saat nongkrong atau ngevlog, serta harganya sangat terjangkau yang memicu pembeli impulsif.",
+        "target_buyer": "Gen Z, Mahasiswa, Pekerja Komuter, dan Content Creator pemula yang aktif seharian di luar rumah.",
+        "highlights": "1. Langsung colok ke HP tanpa butuh kabel tambahan. 2. Ukuran super mini seukuran lipstik, ringan masuk kantong. 3. Dilengkapi indikator baterai LED & Fast Charging 20W.",
+        "link": "https://shopee.co.id/baseus.official",
+        "image_url": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "MINI POWERBANK CAPSULE WIRELESS PO",
+                "badge": "TRENDING 96/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "KUALITAS ORIGINAL GARANSI RESMI",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: GEN Z",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI BASEUS OFFICIAL SHOP",
+                "badge": "HARGA Rp 59.000"
+            }
+        ],
+        "tiktok_script": {
+            "hook": "Sumpah, stop bawa powerbank segede bata yang bikin tas kamu makin berat!",
+            "story": "Kemarin HP aku hampir mati pas lagi seru ngevlog di kafe. Beruntung bawa powerbank kapsul mini ini, tinggal colok tanpa kabel ribet dan baterai langsung keisi cepat banget!",
+            "cta": "Mumpung lagi promo diskon dan gratis ongkir, buruan klik keranjang kuning di kiri bawah sebelum kehabisan!"
+        },
+        "shopee_script": {
+            "hook": "RACUN SHOPEE ANJLOK HARGA! POWERBANK KAPSUL CUMA 50 RIBUAN?!",
+            "story": "Desainnya futuristik mini seukuran lipstik, kapasitas 5000mAh fast charging, dan udah ada LED display-nya! Bebas kabel ruwet, pas banget buat kamu yang malas bawa tas besar.",
+            "cta": "Langsung checkout di keranjang Shopee atau klik link di bio sekarang juga mumpung voucher diskonnya masih aktif!"
+        },
+        "discussion_history": [
+            {
+                "sender": "Dina",
+                "time": "12:02",
+                "text": "Bos Ahmad, kami menemukan barang viral baru: Mini Powerbank Capsule Wireless Pocket 5000mAh Direct Plug (Type-C & Lightning). Skor Cuan 96/100. Menunggu keputusan ACC dari Bos!"
+            },
+            {
+                "sender": "Ahmad (CEO)",
+                "time": "07:57",
+                "text": "❌ Ditolak oleh Bos Ahmad (Alasan: Cari kategori lain yang margin lebih besar). Dina & Gilang langsung meriset pengganti."
+            },
+            {
+                "sender": "Ahmad (CEO)",
+                "time": "07:57",
+                "text": "❌ Ditolak oleh Bos Ahmad (Alasan: ganti). Dina & Gilang langsung meriset pengganti."
+            }
+        ],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "store_name": "Baseus Official Shop",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (35.2RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/baseus.official",
+        "tiktok_store_url": "https://www.tiktok.com/@baseus.indonesia",
+        "video_ready": true
+    },
+    {
+        "id": "p_1",
+        "name": "TWS Gaming Low Latency X15",
+        "category": "Gadget & Audio",
+        "price": "Rp 49.000",
+        "commission": "12%",
+        "commission_est": "Rp 5.880 / order",
+        "cuan_score": "96/100",
+        "status": "approved",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Hari ini, 14:15 WIB",
+        "why_viral": "Dicari jutaan pemain Mobile Legends & Free Fire karena latency 40ms. Harga psikologis di bawah 50rb memicu impulse buying sangat tinggi di FYP TikTok & Shopee Video.",
+        "target_buyer": "Pelajar, mahasiswa, gamer mobile pemula.",
+        "highlights": "Delay ultra-rendah 40ms, baterai tahan 24 jam dengan case charging LED, audio bass punchy.",
+        "link": "https://shopee.co.id/acome.official",
+        "image_url": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "TWS GAMING LOW LATENCY X15",
+                "badge": "TRENDING 96/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "DELAY ULTRA-RENDAH 40MS, BATERAI TAHAN 24 ",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: PELAJAR",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI ACOME OFFICIAL SHOP",
+                "badge": "HARGA Rp 49.000"
+            }
+        ],
+        "tiktok_script": {
+            "hook": "Gak nyangka nemu TWS 40 ribuan tapi delay-nya beneran NOL pas lagi war Mobile Legends! 😱",
+            "story": "Biasanya TWS murah itu suaranya mendem dan delay sedetik bikin mati konyol pas ranked. Tapi TWS X15 ini beda banget, langkah musuh kedengeran jelas dari kiri kanan, bass-nya juga empuk.",
+            "cta": "Mumpung voucher gratis ongkir + flash sale 40 ribuan masih aktif, langsung klik keranjang kuning di kiri bawah ya sebelum kehabisan stok! 🔥"
+        },
+        "shopee_script": {
+            "hook": "RACUN SHOPEE BARANG 40 RIBUAN RATING 4.9 BINTANG! 🔥",
+            "story": "Buat kalian yang nyari earphone gaming bluetooth gak bikin kantong jebol, TWS X15 ini jawabannya. Tahan 24 jam, ada mic jernih, dan casing-nya ada indikator baterai LED keren.",
+            "cta": "Cek link promo di bio atau keranjang Shopee sekarang, lagi ada diskon 50% plus cashback ekstra! 🛒"
+        },
+        "discussion_history": [
+            {
+                "sender": "Dina",
+                "time": "14:15",
+                "text": "Bos Ahmad, ini hasil patroli riset trending siang ini. TWS X15 terjual 8.200 unit minggu ini di TikTok Shop & Shopee. Margin komisi 12% sangat sehat. Menunggu persetujuan Bos Ahmad untuk diposting!"
+            },
+            {
+                "sender": "Ahmad (CEO)",
+                "time": "11:57",
+                "text": "✅ Disetujui (ACC) oleh Bos Ahmad. Naskah TikTok & Shopee siap diproduksi/diposting!"
+            }
+        ],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "store_name": "Acome Official Shop",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (48.1RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/acome.official",
+        "tiktok_store_url": "https://www.tiktok.com/@acomeindonesia",
+        "video_ready": true
+    },
+    {
+        "id": "p_1795603037_365",
+        "name": "Kipas Angin Leher Mini Portable (Bladeless Neck Fan)",
+        "category": "Elektronik & Rumah Tangga",
+        "price": "Rp 65.000",
+        "commission": "15%",
+        "commission_est": "Rp 9.750 / order",
+        "cuan_score": "97/100",
+        "status": "approved",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Hari ini, 10:37 WIB",
+        "why_viral": "Cuaca panas ekstrem di Indonesia membuat produk pendingin portabel hands-free jadi kebutuhan mendesak. Desain tanpa baling futuristik aman untuk rambut, cocok dipakai komuter motor/KRL.",
+        "target_buyer": "Pekerja komuter, pengendara motor, ibu-ibu, dan mahasiswa.",
+        "highlights": "Hands-free tanpa dipegang, aman tanpa baling, 3 level kecepatan angin, baterai tahan 6 jam.",
+        "link": "https://shopee.co.id/ugreen.official.store",
+        "image_url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "KIPAS ANGIN LEHER MINI PORTABLE (B",
+                "badge": "TRENDING 97/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "HANDS-FREE TANPA DIPEGANG, AMAN TANPA BALI",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: PEKERJA KOMUTER",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI UGREEN OFFICIAL STORE",
+                "badge": "HARGA Rp 65.000"
+            }
+        ],
+        "tiktok_script": {
+            "hook": "Sumpah nyesel banget baru tahu ada kipas secanggih ini pas cuaca lagi panas-panasnya!",
+            "story": "Capek kan keringetan terus pas di jalan atau lagi antre? Tinggal kalungin kipas ini di leher, anginnya langsung sejuk sebadan-badan tanpa takut rambut nyangkut!",
+            "cta": "Biar gak kepanasan lagi, buruan klik keranjang kuning di kiri bawah sekarang sebelum kehabisan!"
+        },
+        "shopee_script": {
+            "hook": "RACUN SHOPEE! KIPAS ANGIN LEHER VIRAL DISKON 70% HARI INI!",
+            "story": "Cuma 60 ribuan kamu sudah dapat kipas angin portable estetik tanpa baling yang super adem, batrenya awet, dan gampang dibawa kemana-mana. Wajib punya buat yang gampang gerah!",
+            "cta": "Jangan sampai kehabisan promonya, langsung klik keranjang hijau di bawah video ini ya!"
+        },
+        "discussion_history": [
+            {
+                "sender": "Ahmad (CEO)",
+                "time": "11:58",
+                "text": "✅ Disetujui (ACC) oleh Bos Ahmad. Naskah TikTok & Shopee siap diproduksi/diposting!"
+            }
+        ],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "store_name": "Ugreen Official Store",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (27.5RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/ugreen.official.store",
+        "tiktok_store_url": "https://www.tiktok.com/@ugreen_indonesia",
+        "video_ready": true
+    },
+    {
+        "id": "p_2",
+        "name": "Smartwatch ZL02D Heart Rate & Notif WA",
+        "category": "Smart Wearables",
+        "price": "Rp 89.000",
+        "commission": "14%",
+        "commission_est": "Rp 12.460 / order",
+        "cuan_score": "93/100",
+        "status": "approved",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Hari ini, 11:30 WIB",
+        "why_viral": "Tampilan mirip Apple Watch seharga ratusan ribu padahal di bawah 100rb. Cocok untuk konten gaya hidup & produktivitas kerja/olahraga.",
+        "target_buyer": "Pekerja kantoran muda, mahasiswa, pecinta olahraga santai.",
+        "highlights": "Layar sentuh HD 1.28 inci, deteksi detak jantung real-time, notifikasi pesan WA & telepon masuk, tahan air IP67.",
+        "link": "https://shopee.co.id/anker.official",
+        "image_url": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "SMARTWATCH ZL02D HEART RATE & NOTI",
+                "badge": "TRENDING 93/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "LAYAR SENTUH HD 1",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: PEKERJA KANTORAN MUDA",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI ANKER & SOUNDCORE OFFICIAL",
+                "badge": "HARGA Rp 89.000"
+            }
+        ],
+        "tiktok_script": {
+            "hook": "Ngapain buang uang jutaan kalau jam tangan 80 ribuan ini udah bisa baca chat WhatsApp kamu? ⌚",
+            "story": "Tampilannya mewah banget kayak smartwatch mahal. Pas lagi naik motor atau rapat, notifikasi WA langsung muncul di layar tanpa perlu keluarin HP.",
+            "cta": "Lagi ada subsidi flash sale khusus hari ini. Amankan promo termurahnya di keranjang kuning sekarang! ⚡"
+        },
+        "shopee_script": {
+            "hook": "SMARTWATCH PALING LARIS DI SHOPEE DI BAWAH 100 RIBU! 🔥",
+            "story": "Jam tangan pintar ZL02D ini udah waterproof IP67, bisa ukur kalori, cek detak jantung, dan baterainya awet seminggu sekali cas.",
+            "cta": "Buruan checkout di link Shopee yang ada di deskripsi atau bio ya guys, sebelum harga kembali normal! 🛒"
+        },
+        "discussion_history": [],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "store_name": "Anker & Soundcore Official",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (18.9RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/anker.official",
+        "tiktok_store_url": "https://www.tiktok.com/@anker.indonesia",
+        "video_ready": true
+    },
+    {
+        "id": "p_3",
+        "name": "Microphone Wireless Clip-on Type-C & iPhone",
+        "category": "Creator Tools",
+        "price": "Rp 68.000",
+        "commission": "15%",
+        "commission_est": "Rp 10.200 / order",
+        "cuan_score": "98/100",
+        "status": "approved",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Kemarin, 16:45 WIB",
+        "why_viral": "Kebutuhan nomor 1 kreator pemula TikTok & Shopee Video. Problem suara kresek-kresek langsung selesai.",
+        "target_buyer": "Kreator konten, online seller, guru, mahasiswa presentasi.",
+        "highlights": "Plug and play tanpa bluetooth ribet, smart noise cancelling otomatis, baterai 10 jam nonstop.",
+        "link": "https://shopee.co.id/mixio.official",
+        "image_url": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "MICROPHONE WIRELESS CLIP-ON TYPE-C",
+                "badge": "TRENDING 98/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "PLUG AND PLAY TANPA BLUETOOTH RIBET, SMART",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: KREATOR KONTEN",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI MIXIO OFFICIAL SHOP",
+                "badge": "HARGA Rp 68.000"
+            }
+        ],
+        "tiktok_script": {
+            "hook": "Rahasia suara video jernih gak kresek-kresek cuma modal mic 60 ribuan ini! 🎙️",
+            "story": "Gak perlu keluar jutaan buat mic studio. Mic clip-on kecil ini tinggal colok ke HP langsung rekam. Suara bising knalpot atau kipas angin otomatis hilang!",
+            "cta": "Kreator pemula wajib punya, klik keranjang kuning mumpung ready stock dan gratis ongkir! 🔥"
+        },
+        "shopee_script": {
+            "hook": "ALAT WAJIB KONTEN KREATOR PEMULA YANG LAGI VIRAL! 🎙️",
+            "story": "Mic wireless clip-on ini support semua HP Android Type-C dan iPhone. Jangkauan sinyal sampai 20 meter, suara vokal bulat dan jernih.",
+            "cta": "Ambil voucher diskon toko di bio atau keranjang Shopee sekarang juga! 🛒"
+        },
+        "discussion_history": [],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "store_name": "Mixio Official Shop",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (22.8RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/mixio.official",
+        "tiktok_store_url": "https://www.tiktok.com/@mixio.official",
+        "video_ready": true
+    },
+    {
+        "id": "p_4",
+        "name": "Mini Keyboard Wireless RGB Backlight",
+        "category": "Home Tech",
+        "price": "Rp 55.000",
+        "commission": "10%",
+        "commission_est": "Rp 5.500 / order",
+        "cuan_score": "90/100",
+        "status": "approved",
+        "researched_by": "Dina (Analis Cuan) & Gilang (Price Hunter)",
+        "researched_at": "Kemarin, 10:20 WIB",
+        "why_viral": "Solusi ngetik cepat di Smart TV atau TV Box Android dari kasur.",
+        "target_buyer": "Pemilik Smart TV, keluarga, pengguna Android Box.",
+        "highlights": "Touchpad mouse responsif, backlit lampu RGB 3 warna, baterai rechargeable.",
+        "link": "https://shopee.co.id/ugreen.official.store",
+        "image_url": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+        "visual_scenes": [
+            {
+                "title": "Hook & Tampilan Produk (0-5s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "hero_zoom",
+                "headline": "MINI KEYBOARD WIRELESS RGB BACKLIG",
+                "badge": "TRENDING 90/100"
+            },
+            {
+                "title": "Keunikan Utama Produk (5-10s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "detail_closeup",
+                "headline": "TOUCHPAD MOUSE RESPONSIF, BACKLIT LAMPU RG",
+                "badge": "KEUNIKAN PRODUK"
+            },
+            {
+                "title": "Kegunaan & Target Pembeli (10-15s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pan_slide",
+                "headline": "COCOK UNTUK: PEMILIK SMART TV",
+                "badge": "SHOPEE MALL"
+            },
+            {
+                "title": "Promo Toko Resmi & Checkout (15-20s)",
+                "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=720&auto=format&fit=crop&q=85",
+                "camera": "pullback_cta",
+                "headline": "BELI DI UGREEN OFFICIAL STORE",
+                "badge": "HARGA Rp 55.000"
+            }
+        ],
+        "tiktok_script": {
+            "hook": "Nonton Smart TV dari kasur tapi capek ngetik pencet remote satu-satu? Pake ini solusinya! ⌨️",
+            "story": "Mini keyboard wireless ini ukurannya pas di genggaman tangan, ada mouse touchpad-nya, plus lampu RGB estetik buat nonton lampu mati.",
+            "cta": "Murah banget cuma 50 ribuan, klik keranjang kuning sekarang mumpung belum sold out! ⚡"
+        },
+        "shopee_script": {
+            "hook": "BARANG UNIK DAN BERFAEDAH BUAT PEMILIK SMART TV! 📺",
+            "story": "Tinggal colok USB receiver ke TV atau laptop, langsung bisa ngetik dan geser kursor lancar dari kasur jarak 10 meter.",
+            "cta": "Checkout langsung di link Shopee di deskripsi mumpung ada promo gratis ongkir tanpa minimal belanja! 🛒"
+        },
+        "discussion_history": [],
+        "default_duration": 20,
+        "bgm_track": "assets/audio/bgm_viral_beat.wav",
+        "store_name": "Ugreen Official Store",
+        "store_badge": "Shopee Mall",
+        "store_rating": "4.9 ★ (27.5RB+ Terjual)",
+        "shopee_store_url": "https://shopee.co.id/ugreen.official.store",
+        "tiktok_store_url": "https://www.tiktok.com/@ugreen_indonesia",
+        "video_ready": true
+    }
+]

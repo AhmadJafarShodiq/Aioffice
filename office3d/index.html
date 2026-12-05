@@ -1,0 +1,133 @@
+<!doctype html>
+<!-- kredit-maliki: Template oleh Maliki Saputra (@malikisaputra) — https://malikisaputra.biz.id. Lisensi Nonkomersial Maliki Studio: wajib kredit, dilarang dijual (lihat LICENSE). -->
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Kantor AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>.in-iframe #floating-top-bar,.in-iframe #floating-bottom-bar,.in-iframe #quickResultModal,.in-iframe .ko-hud,.in-iframe .ko-mini,.in-iframe .ko-gaya{display:none!important}</style>
+    <script>
+      if (window.self !== window.top) {
+        document.documentElement.classList.add('in-iframe');
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-CY4DKoUE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BZqFDuN5.css">
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- FLOATING TOP BAR -->
+    <div id="floating-top-bar" style="position:fixed;top:14px;left:16px;z-index:9999;display:flex;align-items:center;gap:10px;">
+      <a href="../index.html" style="text-decoration:none;display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;padding:8px 15px;border-radius:10px;font-size:0.8rem;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.2);">← 📊 Buka Dashboard Web</a>
+      <a href="../index.html#view-maps" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px;background:#059669;color:#fff;padding:8px 13px;border-radius:10px;font-size:0.78rem;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,0.4);">🗺️ Data Maps &amp; CSV</a>
+    </div>
+
+    <!-- FLOATING BOTTOM CEO COMMAND BAR -->
+    <div id="floating-bottom-bar" style="position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:min(880px,94vw);z-index:9999;background:rgba(15,23,42,0.92);backdrop-filter:blur(16px);border:1.5px solid rgba(245,158,11,0.5);border-radius:15px;padding:10px 14px;box-shadow:0 20px 60px rgba(0,0,0,0.8);display:flex;flex-direction:column;gap:7px;color:#fff;font-family:system-ui,sans-serif;">
+      <div style="display:flex;gap:8px;">
+        <input type="text" id="ceoQuickCmd" placeholder='👑 Perintah CEO... misal: "carikkan didaerah bondowoso dimaps yang belom punya webb" atau "Analisa barang TWS Shopee"' style="flex:1;background:#080d1a;border:1px solid rgba(255,255,255,0.18);color:#fff;padding:9px 13px;border-radius:9px;font-size:0.84rem;outline:none;" />
+        <button type="button" id="btnCeoQuick" style="background:linear-gradient(135deg,#f59e0b,#ea580c);color:#070b14;border:0;padding:9px 17px;border-radius:9px;font-weight:800;font-size:0.83rem;cursor:pointer;white-space:nowrap;">⚡ Perintahkan!</button>
+      </div>
+      <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center;">
+        <button style="background:rgba(255,255,255,0.08);color:#e2e8f0;border:1px solid rgba(255,255,255,0.12);padding:4px 9px;border-radius:7px;font-size:0.71rem;font-weight:600;cursor:pointer;" onclick="dispatchQuick('carikkan didaerah bondowoso dimaps yang belom punya webb')">🗺️ Bima: List Dinas Bondowoso</button>
+        <button style="background:rgba(255,255,255,0.08);color:#e2e8f0;border:1px solid rgba(255,255,255,0.12);padding:4px 9px;border-radius:7px;font-size:0.71rem;font-weight:600;cursor:pointer;" onclick="dispatchQuick('Analisa barang Shopee TWS Gaming murah 50 ribuan dan siapkan naskah affiliate')">🛍️ Dina &amp; Sinta: Analisa Shopee</button>
+        <button style="background:rgba(255,255,255,0.08);color:#e2e8f0;border:1px solid rgba(255,255,255,0.12);padding:4px 9px;border-radius:7px;font-size:0.71rem;font-weight:600;cursor:pointer;" onclick="dispatchQuick('Buatkan naskah video YouTube Shorts kisah comeback paling gila di Liga Champions')">▶️ Maya: Skrip YouTube Bola</button>
+        <span id="quickStatus" style="font-size:0.73rem;color:#34d399;font-weight:700;display:none;"></span>
+      </div>
+    </div>
+
+    <!-- QUICK POPUP RESULTS -->
+    <div id="quickResultModal" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:10000;width:min(600px,94vw);background:#0f172a;border:2px solid #38bdf8;border-radius:14px;padding:18px;box-shadow:0 25px 80px rgba(0,0,0,0.9);color:#fff;font-family:system-ui,sans-serif;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:8px;">
+        <strong id="modalTitle" style="font-size:0.95rem;color:#38bdf8;">Hasil Tugas Karyawan AI</strong>
+        <button onclick="document.getElementById('quickResultModal').style.display='none'" style="background:none;border:0;color:#fff;font-size:1.1rem;cursor:pointer;">✕</button>
+      </div>
+      <div id="modalBody" style="max-height:300px;overflow-y:auto;font-size:0.78rem;"></div>
+      <div style="margin-top:14px;display:flex;justify-content:flex-end;gap:8px;">
+        <button id="modalBtnCsv" style="display:none;background:#10b981;color:#fff;border:0;padding:7px 13px;border-radius:8px;font-weight:700;cursor:pointer;">📥 Unduh Excel (.CSV)</button>
+        <a href="../index.html" style="background:#0284c7;color:#fff;text-decoration:none;padding:7px 13px;border-radius:8px;font-weight:700;font-size:0.78rem;">Buka di Dashboard →</a>
+      </div>
+    </div>
+
+    <script>
+      async function dispatchQuick(cmdText) {
+        const cmd = (cmdText || document.getElementById('ceoQuickCmd').value).trim();
+        if (!cmd) return;
+        document.getElementById('ceoQuickCmd').value = '';
+        const st = document.getElementById('quickStatus');
+        st.style.display = 'inline'; st.textContent = '⚡ Memproses perintah ke Karyawan AI...';
+        try {
+          const r = await (await fetch('../api.php?action=ceo_command', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ command: cmd }) })).json();
+          const tasks = r.plan?.tasks || [];
+          for (const t of tasks) {
+            st.textContent = `⚡ Menjalankan: ${t.label}`;
+            if (t.action === 'maps') {
+              const mr = await (await fetch('../api.php?action=maps_search', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ city: t.params?.city || 'Bondowoso', category: t.params?.category || 'government' }) })).json();
+              showModal('🗺️ Data Maps & Dinas ' + (t.params?.city || 'Bondowoso'), mr.maps_list || [], 'maps');
+            } else if (t.action === 'shopee') {
+              const sr = await (await fetch('../api.php?action=shopee_analyze', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ product: t.params?.product || cmd, price: 'Promo Shopee' }) })).json();
+              showModal('🛍️ Analisa Shopee ' + (t.params?.product || cmd), sr.data, 'shopee');
+            } else {
+              const yr = await (await fetch('../api.php?action=youtube_script', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ topic: t.params?.topic || cmd, niche: t.params?.niche || 'bola', ratio: '9:16' }) })).json();
+              showModal('▶️ Naskah Video YouTube: ' + (yr.data?.title || ''), yr.data, 'youtube');
+            }
+          }
+          st.textContent = '✅ Tugas selesai!';
+        } catch(e) {
+          st.textContent = '❌ Gagal: ' + e.message;
+        }
+      }
+
+      function showModal(title, data, type) {
+        document.getElementById('modalTitle').textContent = title;
+        const mb = document.getElementById('modalBody');
+        const csvBtn = document.getElementById('modalBtnCsv');
+        csvBtn.style.display = 'none';
+
+        if (type === 'maps') {
+          const list = data || [];
+          csvBtn.style.display = 'inline-block';
+          csvBtn.onclick = () => {
+            const rows = [["No","Nama","Kategori","Kota","Alamat","Telepon","Website","Catatan"], ...list.map((m, i) => [i+1, m.name, m.category, m.city, m.address, m.phone, m.website, m.note])];
+            const a = document.createElement("a");
+            a.href = URL.createObjectURL(new Blob(["\uFEFF" + rows.map(r => r.map(v => `"${String(v||'').replace(/"/g,'""')}"`).join(",")).join("\n")], { type: "text/csv;charset=utf-8;" }));
+            a.download = "data_dinas_maps.csv"; a.click();
+          };
+          mb.innerHTML = `
+            <div style="margin-bottom:8px;font-weight:700;color:#34d399;">Ditemukan ${list.length} Lokasi:</div>
+            ${list.slice(0, 15).map((m, i) => `
+              <div style="padding:6px;border-bottom:1px solid rgba(255,255,255,0.06);">
+                <strong style="color:#38bdf8;">${i+1}. ${m.name}</strong>
+                <div style="color:#94a3b8;font-size:0.71rem;">${m.address || m.city} • ${m.phone || 'Tanpa Telp'}</div>
+                <div style="color:${m.note==='Belum Ada Website'?'#fbbf24':'#34d399'};font-size:0.69rem;">${m.note || 'Tersedia'}</div>
+              </div>
+            `).join('')}
+          `;
+        } else if (type === 'shopee') {
+          const an = data?.analysis || {};
+          mb.innerHTML = `
+            <div style="background:#081024;padding:10px;border-radius:8px;border:1px solid #10b981;">
+              <strong style="color:#fcd34d;font-size:0.86rem;">⭐ Skor Cuan: ${an.score || '90/100'}</strong>
+              <div style="margin-top:4px;color:#cbd5e1;">🎯 Target: ${an.target_buyer || '-'}</div>
+              <div style="margin-top:4px;color:#94a3b8;">💡 Alasan Laris: ${an.why_viral || '-'}</div>
+            </div>
+          `;
+        } else {
+          mb.innerHTML = `
+            <div style="background:#081024;padding:10px;border-radius:8px;border:1px solid #22d3ee;">
+              <strong style="color:#22d3ee;font-size:0.86rem;">🎬 ${data?.title || 'Video Script'}</strong>
+              <div style="margin-top:4px;color:#cbd5e1;font-size:0.74rem;">${data?.description || ''}</div>
+            </div>
+          `;
+        }
+        document.getElementById('quickResultModal').style.display = 'block';
+      }
+
+      document.getElementById('btnCeoQuick').addEventListener('click', () => dispatchQuick());
+      document.getElementById('ceoQuickCmd').addEventListener('keydown', e => { if (e.key === 'Enter') dispatchQuick(); });
+    </script>
+  </body>
+</html>

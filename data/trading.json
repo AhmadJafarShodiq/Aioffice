@@ -1,0 +1,121 @@
+{
+    "settings": {
+        "enabled": true,
+        "mode": "paper",
+        "initial_balance_idr": 10000000,
+        "balance_idr": 5625000,
+        "risk_per_trade_pct": 1.5,
+        "daily_loss_limit_pct": 4,
+        "daily_loss_idr": 0,
+        "last_date": "2026-11-26",
+        "notify_wa": true,
+        "pairs": [
+            "BTC",
+            "ETH",
+            "SOL",
+            "BNB"
+        ],
+        "indodax_api_key": "",
+        "indodax_secret_key": ""
+    },
+    "market_cache": {
+        "BTC": {
+            "symbol": "BTC",
+            "pair_idr": "BTC/IDR",
+            "price_idr": 1116000000,
+            "high_idr": 1130256000,
+            "low_idr": 1107498000,
+            "price_usd": 60480,
+            "ema9": 60611.98,
+            "ema21": 60610.03,
+            "rsi14": 47.3,
+            "trend": "UPTREND",
+            "signal": "BUY",
+            "sl_pct": 1.2,
+            "tp_pct": 2.4,
+            "updated_at": "23:18:11"
+        },
+        "ETH": {
+            "symbol": "ETH",
+            "pair_idr": "ETH/IDR",
+            "price_idr": 31148000,
+            "high_idr": 31723000,
+            "low_idr": 30849000,
+            "price_usd": 1691.61,
+            "ema9": 1698.17,
+            "ema21": 1697.62,
+            "rsi14": 44.38,
+            "trend": "UPTREND",
+            "signal": "BUY",
+            "sl_pct": 1.26,
+            "tp_pct": 2.53,
+            "updated_at": "23:18:12"
+        },
+        "SOL": {
+            "symbol": "SOL",
+            "pair_idr": "SOL/IDR",
+            "price_idr": 1309316,
+            "high_idr": 1320000,
+            "low_idr": 1290289,
+            "price_usd": 70.99,
+            "ema9": 71.22,
+            "ema21": 71.13,
+            "rsi14": 48.89,
+            "trend": "UPTREND",
+            "signal": "BUY",
+            "sl_pct": 1.2,
+            "tp_pct": 2.4,
+            "updated_at": "23:18:12"
+        },
+        "BNB": {
+            "symbol": "BNB",
+            "pair_idr": "BNB/IDR",
+            "price_idr": 10210938,
+            "high_idr": 10350902,
+            "low_idr": 10051057,
+            "price_usd": 553.52,
+            "ema9": 554.27,
+            "ema21": 553.63,
+            "rsi14": 51.74,
+            "trend": "UPTREND",
+            "signal": "BUY",
+            "sl_pct": 1.32,
+            "tp_pct": 2.64,
+            "updated_at": "23:18:12"
+        }
+    },
+    "market_cache_ts": 1795735091,
+    "open_positions": [
+        {
+            "id": "tr_1795729876_96",
+            "symbol": "ETH",
+            "pair_idr": "ETH/IDR",
+            "mode": "paper",
+            "entry_idr": 31497000,
+            "live_idr": 31148000,
+            "stop_loss_idr": 31103288,
+            "tp_idr": 32284425,
+            "invested_idr": 2500000,
+            "qty": 0.07937263866399974,
+            "unrealized_idr": -27701,
+            "reason": "Sinyal BUY (UPTREND, RSI 58.62)",
+            "opened_at": "26/11 21:51"
+        },
+        {
+            "id": "tr_1795733590_52",
+            "symbol": "BTC",
+            "pair_idr": "BTC/IDR",
+            "mode": "paper",
+            "entry_idr": 1120543000,
+            "live_idr": 1116000000,
+            "stop_loss_idr": 1107096484,
+            "tp_idr": 1147436032,
+            "invested_idr": 1875000,
+            "qty": 0.0016732958931518023,
+            "unrealized_idr": -7602,
+            "reason": "Sinyal BUY (UPTREND, RSI 49.34)",
+            "opened_at": "26/11 22:53"
+        }
+    ],
+    "trade_history": []
+}
